@@ -1,0 +1,26 @@
+build flutter game As a senior product designer specializing in health-tech and gamification, generate a detailed concept for a revolutionary, all-in-one eye health application. The app's core mission is to transform mundane eye care routines into engaging, enjoyable, and effective experiences for users of all ages. The concept should be structured around three primary pillars: Gamified Vision Screening, Interactive Vision Therapy, and Engaging Eye Exercises.
+
+For each game or module described below, provide a creative name, a core concept explaining the targeted visual skill, detailed step-by-step gameplay instructions, and specific ideas for graphics, UI/UX, and user feedback mechanisms.
+
+Gamified Vision Screening Hub: Develop a suite of fun mini-games that subtly screen for common vision issues. The goal is to motivate users to perform regular self-assessments. Include concepts for:
+Visual Acuity: Design a "find the hidden object" adventure game where the size of the objects corresponds to a Snellen chart.
+
+Color Vision: Create a fast-paced puzzle game, like "Chroma Detective," where the user must identify the odd-colored shape in a grid, gamifying the Ishihara test.
+
+Contrast Sensitivity: Conceptualize a game, like "Foglight Finder," where users must identify faint objects emerging from a digital fog or mist.
+
+Central Vision: Design an interactive "Grid Guardian" module that turns the passive Amsler Grid test into an active task where users tap on perceived distortions.
+
+Interactive Vision Therapy Center: Create a section dedicated to therapeutic games designed to address specific diagnosed conditions, making repetitive therapy sessions motivating and effective, especially for children. Include concepts for:
+Amblyopia (Lazy Eye): Propose a maze or adventure game ("Lazy Eye Labyrinth") that utilizes dichoptic therapy. The gameplay must require both eyes to work together by showing critical elements (e.g., paths, enemies) in different colors visible only through red-blue anaglyph glasses.
+
+Convergence Insufficiency: Design a simple but effective arcade-style game ("Convergence Crossfire") that trains eye convergence by requiring the player to visually "fuse" two separate, approaching images into a single 3D image to score points.
+
+Engaging Eye Exercise Gym: Develop a collection of quick, dynamic mini-games that serve as "workouts" for the eyes, aimed at relieving digital eye strain and improving ocular muscle flexibility. Include concepts for:
+Ocular Motility: Create a space-themed collection ("Ocular Orbit") that includes games for smooth pursuit (tracing a figure-eight pattern of an asteroid) and saccadic eye movements (rapidly looking at targets that appear randomly).
+
+Focus Flexibility (Accommodation): Design a dynamic game ("Depth Jumper") where the player must physically shift their focus from the screen to a distant object in their room to interact with game elements at different visual "depths."
+
+Blink Reminders: Conceptualize a simple, cute module ("Blink Break") featuring an animated character that engages the user in a staring contest to encourage regular blinking.
+
+Finally, outline an overarching app structure that includes user profiles, progress tracking visualized as a journey or skill tree, a rewards system (e.g., points, badges, customizable avatars), and clear, professional advice on when to consult an eye care professional.
